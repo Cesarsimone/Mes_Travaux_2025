@@ -2,6 +2,10 @@
 Documentation    Suite de tests pour l'execution de scripts Robots 
 Library    SeleniumLibrary
 Resource    ../Ressources/Keywords/Keywords.robot
+# mes hooks globaux
+Suite Setup    Login    ${vURL}    ${vBrowser}    ${vUserName}    ${vPassword} 
+Suite Teardown    Logout
+
 
 
 
@@ -14,25 +18,16 @@ ${vProjectName}  ProjetRobotTest227
 ${vProjectDesc}  Description 
 ${vProjectKey}   test0011256
 ${vSiteProjet}   ProjetRobotTestSite.com
+${vTimeout}   10s
     
 *** Test Cases *** 
-
-# ma premiere connexion 
-#Connexion    
-# Etape 1 : Ouvrir le navigateur et aller sur la page de connexion
-#   Open Browser    ${vURL}/login    ${vBrowser}
-#    Maximize Browser Window
-# Etape 2 : Saisir les informations de connexion et se connecter  
-#    Input Text    //*[@id="username"]    ${vUsername}
-#    Input Text   //*[@id="password"]    ${vPassword}   
-#    Click Element  //*[@id="login-submit"]  
-
-
-
+Test case 1
+   Supprimer Projet    ${vProjectKey}   ${vProjectName}
+   Creer projet    ${vProjectName}    ${vProjectDesc}    ${vProjectKey}    ${vSiteProjet}
+*** Keywords ***
 #Suppresion projet existant
 Supprimer Projet
-   
-    Login    ${vURL}    ${vBrowser}    ${vUserName}    ${vPassword}
+    [Arguments]    ${vProjectKey}  ${vProjectName}  
     Wait Until Element Is Visible    //*[@id="top-menu"]/ul/li[4]/a 
     Click Element    //*[@id="top-menu"]/ul/li[4]/a
     Click Element    //*[@id="admin-menu"]/ul/li[1]/a
@@ -43,5 +38,5 @@ Supprimer Projet
     #Wait Until Element Is Visible    //*[@id="content"]/div[2]/table/tbody/tr[3]/td[4]/a[3]
     Input Text    //*[@id="confirm"]   ${vProjectKey}
     Click Element    //*[@id="content"]/form/p/input
-    Logout
+
 
