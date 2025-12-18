@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-12-04T21:56:55.454921" rpa="false" schemaversion="5">
+<suite id="s1" name="ProjetRobot" source="D:\Ecoles\Cegep Bois de Boulogne\Assurance Qualite\ProjetRobot">
+<suite id="s1-s1" name="Scripts" source="D:\Ecoles\Cegep Bois de Boulogne\Assurance Qualite\ProjetRobot\Scripts">
+<suite id="s1-s1-s1" name="Connexion" source="D:\Ecoles\Cegep Bois de Boulogne\Assurance Qualite\ProjetRobot\Scripts\Connexion.robot">
+<test id="s1-s1-s1-t1" name="Supprimer Projet" line="33">
+<kw name="Login" owner="Keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:55.694819" level="INFO">Opening browser 'edge' to base url 'http://localhost:8081/login'.</msg>
+<arg>${vURL}/login</arg>
+<arg>${vBrowser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-12-04T21:56:55.694480" elapsed="2.140429"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-12-04T21:56:57.835199" elapsed="0.029869"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:57.866233" level="INFO">Typing text '6363824' into text field '//*[@id='username']'.</msg>
+<arg>${input_Username}</arg>
+<arg>${vUserName}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T21:56:57.865424" elapsed="0.059282"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:57.925671" level="INFO">Typing text 'Lemalien@237' into text field '//*[@id='password']'.</msg>
+<arg>${input_Password}</arg>
+<arg>${vPassword}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T21:56:57.925104" elapsed="0.062582"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:57.988675" level="INFO">Clicking element '//*[@id='login-submit']'.</msg>
+<arg>${btn_Connexion}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T21:56:57.987912" elapsed="0.047174"/>
+</kw>
+<arg>${vURL}</arg>
+<arg>${vBrowser}</arg>
+<arg>${vUserName}</arg>
+<arg>${vPassword}</arg>
+<status status="PASS" start="2025-12-04T21:56:55.693569" elapsed="2.341689"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id="top-menu"]/ul/li[4]/a</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-12-04T21:56:58.035645" elapsed="0.535309"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:58.572585" level="INFO">Clicking element '//*[@id="top-menu"]/ul/li[4]/a'.</msg>
+<arg>//*[@id="top-menu"]/ul/li[4]/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T21:56:58.571737" elapsed="0.160606"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:58.733142" level="INFO">Clicking element '//*[@id="admin-menu"]/ul/li[1]/a'.</msg>
+<arg>//*[@id="admin-menu"]/ul/li[1]/a</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T21:56:58.732727" elapsed="0.169480"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:58.903061" level="INFO">Typing text 'ProjetRobotTest227' into text field '//*[@id="name"]'.</msg>
+<arg>//*[@id="name"]</arg>
+<arg>${vProjectName}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T21:56:58.902635" elapsed="0.066897"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:58.970352" level="INFO">Clicking element '//*[@id="content"]/form/fieldset/input[2]'.</msg>
+<arg>//*[@id="content"]/form/fieldset/input[2]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-12-04T21:56:58.969988" elapsed="0.047330"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-12-04T21:56:59.018111" level="INFO">Clicking element '//*[@id="content"]/div[2]/table/tbody/tr/td[4]/a[3]'.</msg>
+<msg time="2025-12-04T21:56:59.277782" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-16.png"&gt;&lt;img src="selenium-screenshot-16.png" width="800px"&gt;&lt;/a&gt;</msg>
+<msg time="2025-12-04T21:56:59.278068" level="FAIL">StaleElementReferenceException: Message: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=142.0.3595.94); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff77b40a715
+	0x7ff77b40a774
+	0x7ff77b5bc558
+	0x7ff77b18e1e2
+	0x7ff77b18d35d
+	0x7ff77b18e731
+	0x7ff77b183d16
+	0x7ff77b1824bf
+	0x7ff77b1856cf
+	0x7ff77b18578f
+	0x7ff77b1c5b65
+	0x7ff77b1bb8c6
+	0x7ff77b1e3c8a
+	0x7ff77b1bb3d5
+	0x7ff77b1bb2ed
+	0x7ff77b1bb3d5
+	0x7ff77b1fe6f2
+	0x7ff77b1ba8aa
+	0x7ff77b1b9bd1
+	0x7ff77b1ba6d3
+	0x7ff77b2781f4
+	0x7ff77b274717
+	0x7ff77b437375
+	0x7ff77b4257d1
+	0x7ff77b42dc79
+	0x7ff77b411c64
+	0x7ff77b411db3
+	0x7ff77b3ffae6
+	0x7ffaef0de8d7
+	0x7ffaefcac53c
+</msg>
+<arg>//*[@id="content"]/div[2]/table/tbody/tr/td[4]/a[3]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="FAIL" start="2025-12-04T21:56:59.017750" elapsed="0.269675">StaleElementReferenceException: Message: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=142.0.3595.94); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff77b40a715
+	0x7ff77b40a774
+	0x7ff77b5bc558
+	0x7ff77b18e1e2
+	0x7ff77b18d35d
+	0x7ff77b18e731
+	0x7ff77b183d16
+	0x7ff77b1824bf
+	0x7ff77b1856cf
+	0x7ff77b18578f
+	0x7ff77b1c5b65
+	0x7ff77b1bb8c6
+	0x7ff77b1e3c8a
+	0x7ff77b1bb3d5
+	0x7ff77b1bb2ed
+	0x7ff77b1bb3d5
+	0x7ff77b1fe6f2
+	0x7ff77b1ba8aa
+	0x7ff77b1b9bd1
+	0x7ff77b1ba6d3
+	0x7ff77b2781f4
+	0x7ff77b274717
+	0x7ff77b437375
+	0x7ff77b4257d1
+	0x7ff77b42dc79
+	0x7ff77b411c64
+	0x7ff77b411db3
+	0x7ff77b3ffae6
+	0x7ffaef0de8d7
+	0x7ffaefcac53c
+</status>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<arg>//*[@id="confirm"]</arg>
+<arg>${vProjectKey}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-12-04T21:56:59.287997" elapsed="0.000254"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>//*[@id="content"]/form/p/input</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-12-04T21:56:59.288566" elapsed="0.000195"/>
+</kw>
+<kw name="Logout" owner="Keywords">
+<status status="NOT RUN" start="2025-12-04T21:56:59.289178" elapsed="0.000131"/>
+</kw>
+<status status="FAIL" start="2025-12-04T21:56:55.690229" elapsed="3.599362">StaleElementReferenceException: Message: stale element reference: stale element not found
+  (Session info: MicrosoftEdge=142.0.3595.94); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff77b40a715
+	0x7ff77b40a774
+	0x7ff77b5bc558
+	0x7ff77b18e1e2
+	0x7ff77b18d35d
+	0x7ff77b18e731
+	0x7ff77b183d16
+	0x7ff77b1824bf
+	0x7ff77b1856cf
+	0x7ff77b18578f
+	0x7ff77b1c5b65
+	0x7ff77b1bb8c6
+	0x7ff77b1e3c8a
+	0x7ff77b1bb3d5
+	0x7ff77b1bb2ed
+	0x7ff77b1bb3d5
+	0x7ff77b1fe6f2
+	0x7ff77b1ba8aa
+	0x7ff77b1b9bd1
+	0x7ff77b1ba6d3
+	0x7ff77b2781f4
+	0x7ff77b274717
+	0x7ff77b437375
+	0x7ff77b4257d1
+	0x7ff77b42dc79
+	0x7ff77b411c64
+	0x7ff77b411db3
+	0x7ff77b3ffae6
+	0x7ffaef0de8d7
+	0x7ffaefcac53c
+</status>
+</test>
+<doc>Suite de tests pour l'execution de scripts Robots</doc>
+<status status="FAIL" start="2025-12-04T21:56:55.501425" elapsed="3.800046"/>
+</suite>
+<status status="FAIL" start="2025-12-04T21:56:55.498090" elapsed="3.806686"/>
+</suite>
+<status status="FAIL" start="2025-12-04T21:56:55.463114" elapsed="3.852392"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="ProjetRobot" id="s1" pass="0" fail="1" skip="0">ProjetRobot</stat>
+<stat name="Scripts" id="s1-s1" pass="0" fail="1" skip="0">ProjetRobot.Scripts</stat>
+<stat name="Connexion" id="s1-s1-s1" pass="0" fail="1" skip="0">ProjetRobot.Scripts.Connexion</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

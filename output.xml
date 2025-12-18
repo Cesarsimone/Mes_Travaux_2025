@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.1 (Python 3.13.0 on win32)" generated="2025-11-28T17:11:54.757734" rpa="false" schemaversion="5">
+<suite id="s1" name="Connexion" source="d:\Dropbox\Enseignement\Travaux groupes\G1291 AQ\projetRobot\Scripts\Connexion.robot">
+<kw name="Login" owner="Keywords" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:11:55.039924" level="INFO">Opening browser 'chrome' to base url 'http://localhost:8081/login'.</msg>
+<msg time="2025-11-28T17:11:56.552771" level="WARN">The chromedriver version (141.0.7390.54) detected in PATH at C:\Program Files\Python313\Scripts\chromedriver.exe might not be compatible with the detected chrome version (142.0.7444.176); currently, chromedriver 142.0.7444.175 is recommended for chrome 142.*, so it is advised to delete the driver in PATH and retry</msg>
+<arg>${vURL}/login</arg>
+<arg>${vBrowser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-28T17:11:55.039666" elapsed="3.614271"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-28T17:11:58.654399" elapsed="0.051362"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:11:58.706820" level="INFO">Typing text 'user' into text field '//*[@id='username']'.</msg>
+<arg>${input_Username}</arg>
+<arg>${vUserName}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:11:58.706148" elapsed="0.109304"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:11:58.816368" level="INFO">Typing text '12345678A!' into text field '//*[@id='password']'.</msg>
+<arg>${input_Password}</arg>
+<arg>${vPassword}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:11:58.815860" elapsed="0.096997"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:11:58.913388" level="INFO">Clicking element '//*[@id='login-submit']'.</msg>
+<arg>${btn_Connexion}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:11:58.913114" elapsed="0.260954"/>
+</kw>
+<arg>${vURL}</arg>
+<arg>${vBrowser}</arg>
+<arg>${vUserName}</arg>
+<arg>${vPassword}</arg>
+<status status="PASS" start="2025-11-28T17:11:55.038824" elapsed="4.135460"/>
+</kw>
+<test id="s1-t1" name="Test case 1" line="22">
+<kw name="Creer projet" owner="Keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${link_Administration}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-28T17:11:59.175969" elapsed="0.382337"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:11:59.558869" level="INFO">Clicking element '//*[@id='top-menu']/ul/li[4]/a'.</msg>
+<arg>${link_Administration}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:11:59.558631" elapsed="0.281503"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:11:59.841011" level="INFO">Clicking element '//*[@id='admin-menu']/ul/li[1]/a'.</msg>
+<arg>${link_AdminProjets}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:11:59.840578" elapsed="0.407798"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:00.249190" level="INFO">Clicking element '//*[@id='content']/div[1]/a'.</msg>
+<arg>${link_NouveauProjet}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:00.248738" elapsed="0.401676"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:00.651227" level="INFO">Typing text 'robotprojet1291' into text field '//*[@id='project_name']'.</msg>
+<arg>${input_NomProjet}</arg>
+<arg>${vNomProjet}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:00.650790" elapsed="0.172442"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:00.823765" level="INFO">Typing text 'projet1291 robot framework' into text field '//*[@id='project_description']'.</msg>
+<arg>${input_DescProjet}</arg>
+<arg>${vDescriptionProjet}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:00.823484" elapsed="0.108976"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:00.933860" level="INFO">Typing text 'robotprojet1291' into text field '//*[@id='project_identifier']'.</msg>
+<arg>${input_IdProjet}</arg>
+<arg>${vIdProjet}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:00.933009" elapsed="0.121643"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:01.055262" level="INFO">Typing text 'projet1291robot.com' into text field '//*[@id='project_homepage']'.</msg>
+<arg>${input_WebProjet}</arg>
+<arg>${vSiteProjet}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:01.054961" elapsed="0.100688"/>
+</kw>
+<kw name="Select Checkbox" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:01.156192" level="INFO">Selecting checkbox '//*[@id='project_inherit_members']'.</msg>
+<arg>${chk_Public}</arg>
+<doc>Selects the checkbox identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:01.155927" elapsed="0.083213"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:01.239787" level="INFO">Clicking element '//*[@id='new_project']/input[3]'.</msg>
+<arg>${btn_Creer}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:01.239429" elapsed="0.439137"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${div_Success}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-28T17:12:01.678936" elapsed="0.069530"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:01.749832" level="INFO">Verifying element '//*[@id='flash_notice']' contains exact text 'Création effectuée avec succès.'.</msg>
+<arg>${div_Success}</arg>
+<arg>Création effectuée avec succès.</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-11-28T17:12:01.748927" elapsed="0.074567"/>
+</kw>
+<arg>${vNomProjet}</arg>
+<arg>${vDescriptionProjet}</arg>
+<arg>${vIdProjet}</arg>
+<arg>${vSiteProjet}</arg>
+<status status="PASS" start="2025-11-28T17:11:59.175294" elapsed="2.648392"/>
+</kw>
+<kw name="Supprimer projet" owner="Keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:01.824881" level="INFO">Clicking element '//*[@id='top-menu']/ul/li[4]/a'.</msg>
+<arg>${link_Administration}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:01.824694" elapsed="0.185174"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:02.010388" level="INFO">Clicking element '//*[@id='admin-menu']/ul/li[1]/a'.</msg>
+<arg>${link_AdminProjets}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:02.010115" elapsed="0.280556"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:02.291197" level="INFO">Typing text 'robotprojet1291' into text field '//*[@id='name']'.</msg>
+<arg>${input_RechercheProjet}</arg>
+<arg>${vIdProjet}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:02.290909" elapsed="0.128156"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:02.420179" level="INFO">Clicking element '//*[@id='content']/form/fieldset/input[2]'.</msg>
+<arg>${btn_Appliquer}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:02.419848" elapsed="0.145500"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${link_SupprimerProjet}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-28T17:12:02.565966" elapsed="0.071154"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:02.637771" level="INFO">Clicking element '//*[@id='content']/div[2]/table/tbody/tr/td[4]/a[3]'.</msg>
+<arg>${link_SupprimerProjet}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:02.637447" elapsed="0.236624"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:02.874790" level="INFO">Typing text 'robotprojet1291' into text field '//*[@id='confirm']'.</msg>
+<arg>${input_ConfirmSupprimer}</arg>
+<arg>${vIdProjet}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:02.874405" elapsed="0.140828"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:03.016401" level="INFO">Clicking element '//*[@id='content']/form/p/input'.</msg>
+<arg>${btn_SupprimerProjet}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:03.015823" elapsed="0.368154"/>
+</kw>
+<arg>${vIdProjet}</arg>
+<status status="PASS" start="2025-11-28T17:12:01.824350" elapsed="1.560037"/>
+</kw>
+<status status="PASS" start="2025-11-28T17:11:59.174468" elapsed="4.212182"/>
+</test>
+<kw name="Logout" owner="Keywords" type="TEARDOWN">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-11-28T17:12:03.390482" level="INFO">Clicking element '//*[@id='account']/ul/li[2]/a'.</msg>
+<arg>${link_Logout}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-28T17:12:03.390024" elapsed="0.335177"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-11-28T17:12:03.725614" elapsed="2.415742"/>
+</kw>
+<status status="PASS" start="2025-11-28T17:12:03.389660" elapsed="2.752033"/>
+</kw>
+<doc>Mon premier script</doc>
+<status status="PASS" start="2025-11-28T17:11:54.765341" elapsed="11.376510"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="1" fail="0" skip="0" id="s1" name="Connexion">Connexion</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-28T17:11:56.552771" level="WARN">The chromedriver version (141.0.7390.54) detected in PATH at C:\Program Files\Python313\Scripts\chromedriver.exe might not be compatible with the detected chrome version (142.0.7444.176); currently, chromedriver 142.0.7444.175 is recommended for chrome 142.*, so it is advised to delete the driver in PATH and retry</msg>
+</errors>
+</robot>
